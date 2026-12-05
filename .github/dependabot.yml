@@ -1,35 +1,10 @@
 version: 2
 updates:
+  # Single root entry: the pnpm workspace lockfile at the root covers
+  # every workspace package. Per-directory npm entries fail to resolve
+  # workspace dependencies, so they are intentionally not listed.
   - package-ecosystem: "npm"
     directory: "/"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/artifacts/api-server"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/artifacts/mockup-sandbox"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/lib/api-client-react"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/lib/api-spec"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/lib/api-zod"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/lib/db"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/scripts"
     schedule:
       interval: "weekly"
   - package-ecosystem: "github-actions"
