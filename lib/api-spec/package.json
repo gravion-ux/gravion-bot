@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "orval": "^8.50.0"
+    "orval": "^8.57.0"
   },
   "name": "@workspace/api-spec",
   "private": true,
